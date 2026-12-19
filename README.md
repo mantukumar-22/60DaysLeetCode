@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0415-add-strings) |
 | [1859-sorting-the-sentence](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1859-sorting-the-sentence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0345-reverse-vowels-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,4 +38,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
+## Array
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
