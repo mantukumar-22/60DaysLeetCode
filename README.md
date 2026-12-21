@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0415-add-strings) |
 | [1859-sorting-the-sentence](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Simulation
 |  |
 | ------- |
@@ -57,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
