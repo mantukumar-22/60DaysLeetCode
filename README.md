@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1859-sorting-the-sentence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -37,10 +39,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -62,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
