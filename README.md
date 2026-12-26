@@ -21,11 +21,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0415-add-strings) |
+| [3842-toggle-light-bulbs](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1859-sorting-the-sentence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -51,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
