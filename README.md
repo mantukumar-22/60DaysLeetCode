@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0415-add-strings) |
+| [0509-fibonacci-number](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0509-fibonacci-number) |
 ## String
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0509-fibonacci-number) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Counting
 |  |
@@ -79,4 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0319-bulb-switcher) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
