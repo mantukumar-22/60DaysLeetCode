@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0125-valid-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0415-add-strings) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mantukumar-22/60DaysLeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
